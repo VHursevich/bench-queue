@@ -1,3 +1,4 @@
+pub mod dispatch;
 use std::cmp::Reverse;
 use std::collections::BinaryHeap;
 #[derive(Debug, PartialEq, Eq)]

@@ -2,3 +2,4 @@
 name = "bench-queue"
 version = "0.1.0"
 edition = "2021"
+description = "Compare repair bench dispatch policies and staffing on the same arrival log"
