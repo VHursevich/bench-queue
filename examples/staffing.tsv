@@ -1,0 +1,16 @@
+benches	policy	mean_wait	p95_wait	peak_queue	late	max_delay	busy_pct	goal
+1	fifo	61.06	93	12	13	85	100.0	miss
+1	shortest	27.06	99	7	8	95	100.0	miss
+1	deadline	39.06	103	8	12	82	100.0	miss
+2	fifo	16.56	26	7	11	20	95.5	miss
+2	shortest	9.06	48	5	5	30	89.6	miss
+2	deadline	11.50	26	5	7	19	96.7	miss
+3	fifo	2.94	10	3	2	3	90.7	met
+3	shortest	2.62	11	3	1	2	90.7	miss
+3	deadline	2.94	10	3	0	0	89.1	met
+4	fifo	0.31	3	1	0	0	68.1	met
+4	shortest	0.31	3	1	0	0	68.1	met
+4	deadline	0.31	3	1	0	0	68.1	met
+5	fifo	0.00	0	0	0	0	54.4	met
+5	shortest	0.00	0	0	0	0	54.4	met
+5	deadline	0.00	0	0	0	0	54.4	met

@@ -1,0 +1,17 @@
+# ticket   arrival   duration   due
+wheel	0	22	55
+lamp	0	8	35
+rack	2	15	45
+brake	4	8	20
+tube	6	3	18
+saddle	12	10	28
+chain	16	12	51
+cable	18	3	25
+frame	23	26	52
+pedal	24	6	48
+grip	25	3	31
+seat	25	7	41
+valve	32	2	51
+spoke	36	10	62
+bell	43	4	60
+stand	46	8	65
